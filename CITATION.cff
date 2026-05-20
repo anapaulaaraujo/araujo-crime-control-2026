@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the paper and the software archive."
+title: "araujo-crime-control-2026: Replication package for Optimal Control of Criminal Dynamics under Prison Capacity Constraints"
+abstract: >
+  Python implementation of the Araujo Model (2026), a compartmental
+  optimal-control model of crime in which the cost of repression depends
+  endogenously on the state of the prison system. The cost specification
+  takes the smooth power-law form p(x3) = p0 * [1 + (x3/x3_cap)^k]. The
+  model is calibrated against Brazilian administrative microdata covering
+  twelve federation units and tested for methodological generalization in
+  the United States and Colombia. The optimality system is solved via the
+  Forward-Backward Sweep Method with explicit handling of the modified
+  adjoint equation arising from the state-dependent cost.
+type: software
+authors:
+  - family-names: "Araujo"
+    given-names: "Ana Paula de Barros"
+    affiliation: "Centre for Decision Systems and Information Development (CDSID), Universidade Federal de Pernambuco"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Cabral Seixas Costa"
+    given-names: "Ana Paula"
+    affiliation: "Centre for Decision Systems and Information Development (CDSID), Universidade Federal de Pernambuco"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+license: MIT
+repository-code: "https://github.com/anaparaujo-cdsid/araujo-crime-control-2026"
+keywords:
+  - optimal-control
+  - compartmental-models
+  - crime-modeling
+  - Pontryagin
+  - state-dependent-cost
+  - prison-capacity
+  - Brazil
+  - public-safety
+  - operations-research
+version: "1.0.0"
+date-released: "2026-XX-XX"
+preferred-citation:
+  type: article
+  title: "Optimal control of criminal dynamics under prison capacity constraints: a state-dependent cost approach calibrated to Brazilian administrative microdata, with methodological generalization to the United States and Colombia"
+  authors:
+    - family-names: "Araujo"
+      given-names: "Ana Paula de Barros"
+    - family-names: "Cabral Seixas Costa"
+      given-names: "Ana Paula"
+  journal: "Socio-Economic Planning Sciences"
+  year: 2026
+  notes: "Submitted"

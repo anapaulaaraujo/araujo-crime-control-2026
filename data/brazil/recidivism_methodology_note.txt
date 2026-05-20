@@ -1,0 +1,6 @@
+Sample size total: 175,386 individuals (DEPEN/Carrillo 2022, linked records 2010-2016)
+
+Definition 2: Individual is reconvicted within 5 years of release.
+Method: Probabilistic linkage of CPF identifiers across prison registries and police occurrence records.
+Coverage: 13 of 27 federation units with sufficient linkage quality.
+Twelve UFs used in the present study; Maranhão excluded due to low quality in 2024 SISDEPEN vintage.

@@ -1,0 +1,16 @@
+# colombia_prison_data_by_region.csv
+# OFFICIAL data for the Araujo Model (2026) — Colombia calibration
+#
+# Sources:
+#   INPEC Boletín Estadístico Agosto 2024, Tabla 8 — prison_pop_2024, capacity_2024
+#   INPEC Boletín Estadístico Agosto 2024, Tabla 18 — recidivism_intramural
+#   DANE Proyecciones 2024 — regional_pop
+#   Policía Nacional 2025 (Información de Delitos a Nivel de Registro Año 2025) — homicide rates by departmental aggregation
+#
+region,region_name,prison_pop_2024,capacity_2024,regional_pop,recidivism_intramural,hacinamiento_pct,homicide_rate_per_100k
+CENTRAL,Central (Bogotá DC and surroundings),37203,31015,16043873,0.232,20.0,18.6
+OCCIDENTAL,Occidental (Valle del Cauca and Pacific),19588,15491,8132000,0.248,26.4,44.3
+NORTE,Norte (Caribbean coast),9975,7489,12065000,0.263,33.2,26.3
+ORIENTE,Oriente (Santander and east),10943,8416,5470000,0.239,30.0,26.7
+NOROESTE,Noroeste (Antioquia and Chocó),13063,8558,7260000,0.242,52.6,26.6
+VIEJO_CALDAS,Viejo Caldas (Caldas Quindío Risaralda),12758,10954,2555000,0.253,16.5,28.5

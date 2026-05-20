@@ -1,0 +1,24 @@
+# us_prison_data_by_state.csv
+# OFFICIAL data for the Araujo Model (2026) — US calibration
+#
+# Source files in this directory:
+#   incarceration_trends_state.csv (Vera Institute, version 3, May 2025) — prison_pop_2024
+#   BJS Prisoners 2023 Statistical Tables (NCJ 309537) — cross-validation
+#   State DOC reports — capacity_design
+#   US Census 2024 — state_pop_2024
+#   FBI UCR 2024 — homicide_rate
+#   BJS 2018 Recidivism Update (Alper-Durose-Markman) — recidivism_5y_arrest
+#
+state,state_name,prison_pop_2024,capacity_design,state_pop_2024,homicide_rate_2024,recidivism_5y_arrest
+TX,Texas,150353,158000,30975034,6.7,0.62
+CA,California,94717,112000,38965193,5.6,0.58
+FL,Florida,88031,93810,22610726,6.3,0.67
+GA,Georgia,51002,51350,11029227,9.8,0.65
+OH,Ohio,45063,43000,11785935,6.1,0.63
+PA,Pennsylvania,39061,43175,12961683,7.4,0.60
+NY,New York,32918,56000,19571216,4.9,0.48
+IL,Illinois,29242,34000,12549689,8.9,0.46
+MI,Michigan,32969,41700,10037261,6.5,0.52
+NC,North Carolina,31972,36500,10835491,6.5,0.45
+AZ,Arizona,34787,41000,7431344,6.8,0.54
+AL,Alabama,27208,17850,5108468,11.7,0.63
